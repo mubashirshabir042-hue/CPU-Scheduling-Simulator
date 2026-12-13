@@ -63,4 +63,7 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    try:
+        main()
+    except (KeyboardInterrupt, EOFError):        # Ctrl+C or closed input
+        print("\nProgram terminated. Goodbye!")
